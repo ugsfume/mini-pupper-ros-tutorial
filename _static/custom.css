@@ -1,0 +1,22 @@
+/* Tables sit on the left, as they do on GitHub. */
+article table.docutils {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Fold-outs (questions with their answers folded away). */
+article details {
+  border: 1px solid var(--color-background-border);
+  border-left: 0.2rem solid var(--color-brand-primary);
+  border-radius: 0.3rem;
+  padding: 0.5rem 0.9rem;
+  margin: 1rem 0;
+  background: var(--color-background-secondary);
+}
+article details > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+article details[open] > summary {
+  margin-bottom: 0.5rem;
+}
