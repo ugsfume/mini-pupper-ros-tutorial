@@ -1,6 +1,5 @@
 # Building an autonomous robot dog with ROS 2
 
-
 In this tutorial we put together the software that lets a small four-legged robot find its own way through an obstacle
 course: it sees with a lidar, keeps track of where it is, draws a map, plans a path and walks it. We build it one piece at
 a time, first in a simulator, then on the real robot.
